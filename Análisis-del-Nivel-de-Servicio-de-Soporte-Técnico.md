@@ -62,6 +62,7 @@ En este caso, Git y GitHub se utilizaron para organizar y almacenar los cuaderno
  
 El proyecto parte del archivo dssoporte.csv, que contiene información sobre solicitudes registradas en una mesa de ayuda o servicio de soporte técnico. La base cuenta con 2,330 registros y 22 columnas, donde se encuentran los datos relacionados con cada ticket, desde su creación hasta su resolución y cierre.
 3.1.               Diccionario de variables y tipos de datos
+
 N.°
 Columna original
 Columna normalizada (SQL)
@@ -72,111 +73,133 @@ Ticket ID
 ticket_id
 INTEGER (PK)
 Código único de identificación del ticket.
+
 2
 Status
 status
 TEXT
 Estado del ticket: cerrado, abierto o pendiente.
+
 3
 Priority
 priority
 TEXT
 Prioridad asignada a la solicitud.
+
 4
 Source
 source
 TEXT
 Canal de ingreso: correo, chat, teléfono o portal.
+
 5
 Topic
 topic
 TEXT
 Tema o motivo de la solicitud.
+
 6
 Agent Group
 agent_group
 TEXT
 Grupo o equipo responsable.
+
 7
 Agent Name
 agent_name
 TEXT
 Nombre del agente asignado.
+
 8
 Created time
 created_time
 TEXT
 Fecha y hora de creación del ticket.
+
 9
 Expected SLA to resolve
 expected_sla_to_resolve
 TEXT
 Fecha y hora límite para resolver la solicitud.
+
 10
 Expected SLA to first response
 expected_sla_to_first_response
 TEXT
 Fecha y hora límite para la primera respuesta.
+
 11
 First response time
 first_response_time
 TEXT
 Fecha y hora de la primera respuesta.
+
 12
 SLA For first response
 sla_for_first_response
 TEXT
 Indicador de cumplimiento del SLA de primera respuesta.
+
 13
 Resolution time
 resolution_time
 TEXT
 Fecha y hora de resolución.
+
 14
 SLA For Resolution
 sla_for_resolution
 TEXT
 Indicador de cumplimiento del SLA de resolución.
+
 15
 Close time
 close_time
 TEXT
 Fecha y hora del cierre definitivo.
+
 16
 Agent interactions
 agent_interactions
 INTEGER
 Cantidad de interacciones del agente.
+
 17
 Survey results
 survey_results
 REAL
 Calificación de la encuesta de satisfacción.
+
 18
 Product group
 product_group
 TEXT
 Grupo de productos o servicios relacionado.
+
 19
 Support Level
 support_level
 TEXT
 Nivel de soporte que atiende la solicitud.
+
 20
 Country
 country
 TEXT
 País de origen del ticket.
+
 21
 Latitude
 latitude
 REAL
 Coordenada geográfica de latitud.
+
 22
 Longitude
 longitude
 REAL
 Coordenada geográfica de longitud.
+
 
  
 3.2.               Limpieza y tratamiento de los datos
@@ -184,10 +207,6 @@ Coordenada geográfica de longitud.
 Antes de trabajar con la información, se realizó una revisión general para identificar posibles problemas en los registros y dejar la base lista para su análisis. Primero, se modificaron los nombres de las columnas para que todos tuvieran un formato uniforme (snake_case), utilizando letras minúsculas y guiones bajos en lugar de espacios.
 También se revisaron las columnas que contenían fechas y horas. Estas se convirtieron al formato datetime de Pandas y posteriormente se estandarizaron para mantener una estructura uniforme. Además, se verificó que no existieran tickets duplicados, tomando como referencia el campo ticket_id. Cuando se encontraron registros repetidos, se conservó uno solo.
 En cuanto a los valores faltantes, se decidió mantenerlos en las columnas de encuestas y fechas de cierre o resolución cuando correspondían a tickets que todavía no habían finalizado. De esta manera, se evitó asignar valores que pudieran alterar los resultados. Finalmente, durante la etapa de transformación se revisaron los tiempos de resolución y se descartaron los registros que presentaban valores negativos.
- 
-4.        Bibliografía
- 
-
  
 
 4. Descripción de los pasos realizados en el proyecto
