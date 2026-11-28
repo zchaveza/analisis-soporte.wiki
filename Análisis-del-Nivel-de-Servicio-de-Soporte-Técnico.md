@@ -261,10 +261,13 @@ Gráfico 5. Top 10 países con más tickets (Matplotlib, barras horizontales). I
 https://github.com/zchaveza/analisis-soporte/blob/main/img/5_top_paises.png
 
 Gráfico 6. Satisfacción promedio por grupo de agentes (Matplotlib, barras horizontales). Imagen: 6_satisfaccion_por_grupo.png. Qué muestra: el promedio de survey_results por grupo de agentes.
-https://github.com/zchaveza/analisis-soporte/blob/main/img/5_top_paises.png
+https://github.com/zchaveza/analisis-soporte/blob/main/img/6_satisfaccion_por_grupo.png
+
+Gráfico 7. Ubicación geográfica de los tickets (Matplotlib, dispersión de latitud y longitud). Imagen: 7_mapa_coordenadas.png. Qué muestra: la distribución espacial de los tickets según sus coordenadas. 
+https://github.com/zchaveza/analisis-soporte/blob/main/img/7_mapa_coordenadas.png
 
 
-Gráfico 7. Tickets por mes (interactivo) (Bokeh, línea y puntos). Captura de pantalla del gráfico. Qué muestra: la serie mensual del gráfico 3 con valores exactos por mes al pasar el cursor. 
+Gráfico 8. Tickets por mes (interactivo) (Bokeh, línea y puntos). Captura de pantalla del gráfico. Qué muestra: la serie mensual del gráfico 3 con valores exactos por mes al pasar el cursor. 
 
 Exploración con PyGWalker. Captura de pantalla de la interfaz. Qué muestra: un entorno tipo Tableau para cruzar campos libremente. 
 
