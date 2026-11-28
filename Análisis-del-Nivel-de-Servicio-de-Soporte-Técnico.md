@@ -68,6 +68,7 @@ Columna original
 Columna normalizada (SQL)
 Tipo SQLite
 Descripción
+
 1
 Ticket ID
 ticket_id
@@ -263,12 +264,7 @@ Gráfico 6. Satisfacción promedio por grupo de agentes (Matplotlib, barras hori
 https://github.com/zchaveza/analisis-soporte/blob/main/img/5_top_paises.png
 
 
-Gráfico 7. Ubicación geográfica de los tickets (Matplotlib, dispersión de latitud y longitud). Imagen: 7_mapa_coordenadas.png. Qué muestra: la distribución espacial de los tickets según sus coordenadas. 
-https://github.com/zchaveza/analisis-soporte/blob/main/img/7_mapa_coordenadas.png
-
-Gráfico 8. Top 10 países (interactivo) (Bokeh, barras). Captura de pantalla del gráfico. Qué muestra: la misma información del gráfico 5, con herramientas de zoom, desplazamiento y un cuadro informativo al pasar el cursor. 
-
-Gráfico 9. Tickets por mes (interactivo) (Bokeh, línea y puntos). Captura de pantalla del gráfico. Qué muestra: la serie mensual del gráfico 3 con valores exactos por mes al pasar el cursor. 
+Gráfico 7. Tickets por mes (interactivo) (Bokeh, línea y puntos). Captura de pantalla del gráfico. Qué muestra: la serie mensual del gráfico 3 con valores exactos por mes al pasar el cursor. 
 
 Exploración con PyGWalker. Captura de pantalla de la interfaz. Qué muestra: un entorno tipo Tableau para cruzar campos libremente. 
 
