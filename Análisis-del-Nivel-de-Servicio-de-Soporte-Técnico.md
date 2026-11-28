@@ -226,25 +226,34 @@ Se generaron visualizaciones con tres herramientas: Matplotlib para gráficos es
 Para cada gráfico, inserta la imagen en la Wiki (arrástrala al editor) y completa la observación con lo que realmente ves.
 
 Gráfico 1. Tickets por estado (Matplotlib, barras). Imagen: 1_tickets_por_estado.png. Qué muestra: la cantidad de tickets según su estado (por ejemplo, abiertos, resueltos o cerrados). 
-
+https://github.com/zchaveza/analisis-soporte/blob/main/img/1_tickets_por_estado.png
 
 Gráfico 2. Tickets por prioridad (Matplotlib, circular). Imagen: 2_tickets_por_prioridad.png. Qué muestra: la distribución porcentual de los tickets por nivel de prioridad. 
+https://github.com/zchaveza/analisis-soporte/blob/main/img/2_tickets_por_prioridad.png
 
 Gráfico 3. Tickets creados por mes (Matplotlib, línea). Imagen: 3_tickets_por_mes.png. Qué muestra: la evolución mensual del volumen de tickets. 
+https://github.com/zchaveza/analisis-soporte/blob/main/img/3_tickets_por_mes.png
 
 Gráfico 4. Distribución de horas de resolución (Matplotlib, histograma). Imagen: 4_horas_resolucion.png. Qué muestra: cuánto tardan en resolverse los tickets (se recorta el 1 % superior para que sea legible). 
+https://github.com/zchaveza/analisis-soporte/blob/main/img/4_horas_resolucion.png
 
 Gráfico 5. Top 10 países con más tickets (Matplotlib, barras horizontales). Imagen: 5_top_paises.png. Qué muestra: los países que generan más solicitudes. 
+https://github.com/zchaveza/analisis-soporte/blob/main/img/5_top_paises.png
 
 Gráfico 6. Satisfacción promedio por grupo de agentes (Matplotlib, barras horizontales). Imagen: 6_satisfaccion_por_grupo.png. Qué muestra: el promedio de survey_results por grupo de agentes.
+https://github.com/zchaveza/analisis-soporte/blob/main/img/5_top_paises.png
+
 
 Gráfico 7. Ubicación geográfica de los tickets (Matplotlib, dispersión de latitud y longitud). Imagen: 7_mapa_coordenadas.png. Qué muestra: la distribución espacial de los tickets según sus coordenadas. 
+https://github.com/zchaveza/analisis-soporte/blob/main/img/7_mapa_coordenadas.png
 
 Gráfico 8. Top 10 países (interactivo) (Bokeh, barras). Captura de pantalla del gráfico. Qué muestra: la misma información del gráfico 5, con herramientas de zoom, desplazamiento y un cuadro informativo al pasar el cursor. 
 
 Gráfico 9. Tickets por mes (interactivo) (Bokeh, línea y puntos). Captura de pantalla del gráfico. Qué muestra: la serie mensual del gráfico 3 con valores exactos por mes al pasar el cursor. 
 
 Exploración con PyGWalker. Captura de pantalla de la interfaz. Qué muestra: un entorno tipo Tableau para cruzar campos libremente. 
+
+
 5. Conclusiones
 Hallazgos principales
 * El dataset contiene 2,330 tickets entre el 2 de enero de 2023 y el 12 de diciembre de 2023 (sobre los 911 registros con fecha de creación válida), atendidos por 8 agentes en 12 países.
